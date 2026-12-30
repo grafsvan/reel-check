@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+.env
+# results and lists of shops belong to the user's project
+/prices/
+/snapshots/
+/shops.json
+/own.json
+*.mp4
+*.wav
